@@ -1,0 +1,95 @@
+#RoomContainer {
+    width: 100%;
+    display: flex;
+    overflow: scroll;
+    text-align: center;
+    min-height: 88vh;
+    max-height: 88vh;
+    margin: 0;
+    padding: 0;
+
+}
+
+.Room {
+    /* display: inline-block; */
+    min-width: 13%;
+    height: fit-content;
+}
+
+.RoomName {
+    min-height: 10vh;
+    max-height: 10vh;
+    border-right: 1px solid #000;
+    border-bottom: 1px solid #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.RoomName h3 {
+    width: 100%;
+}
+
+.TimeSlotList {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: fit-content;
+    border-right: 1px #000 solid;
+    border-left: 1px #000 solid;
+    position: sticky;
+    background: white;
+    left: 0;
+    z-index: 1;
+    margin-right: 15px;
+    background-color: rgb(138, 181, 255);
+}
+
+.TimeSlotName {
+    min-height: 10vh;
+    max-height: 10vh;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #000;
+}
+
+.TimeSlotContainer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.TimeSlot {
+    min-height: 5vh;
+    max-height: 5vh;
+    border-bottom: 1px solid #000;
+}
+
+.UnbookedSlot,
+.BookedSlot {
+    min-height: 5vh;
+    border-right: 1px solid #000;
+    border-bottom: 1px solid #000;
+    box-sizing: border-box;
+}
+
+.BookedSlot {
+    background-color: rgb(89, 157, 73);
+    /* position: 'absolute'; */
+    top: 100px;
+    left: 100px;
+    width: 90%;
+    z-index: 0;
+    border-bottom: 1px solid black;
+}
+
+.AgendaMenu {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}

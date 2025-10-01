@@ -1,0 +1,43 @@
+#InfoDiv{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(190, 226, 255);
+    border-radius: 0 0 45px 45px ;
+}
+#TitleDiv{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(190, 226, 255);
+}
+
+#MapCardContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#MapGridContainer{
+    max-width: 85%;
+    padding: 2%;
+    margin: 1%;
+    border-radius: 15px;
+    background-color: rgb(238, 253, 151);
+}
+
+.GridTitle{
+    width: 100%;
+}
+
+#MapCardItem{
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 15px;
+
+    min-width: 20%;
+    height: fit-content;
+}
